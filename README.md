@@ -1,346 +1,291 @@
-<!-- ═══════════════════════════════  HEADER  ═══════════════════════════════ -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=220&section=header&text=Sudhanshu%20Tamboli&fontSize=52&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20Developer%20%E2%80%A2%20Generative%20AI%20%E2%80%A2%20Multimodal%20AI&descAlignY=58&descSize=18&animation=fadeIn" width="100%" alt="Sudhanshu Tamboli banner"/>
-
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=7C3AED&center=true&vCenter=true&width=680&lines=Building+production+GenAI+%26+RAG+systems;Voice+agents%3A+Speech-to-Text+%E2%86%92+LLM+%E2%86%92+Text-to-Speech;Multimodal+AI+for+vision%2C+audio+%26+text;Python+%E2%80%A2+FastAPI+%E2%80%A2+LangChain+%E2%80%A2+LangGraph" alt="Typing SVG"/>
-</a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"/>
+  <img src="assets/header-light.svg" width="100%" alt="Sudhanshu Tamboli. AI/ML Developer, Generative AI, Multimodal AI. Shipping voice agents, RAG and vision AI."/>
+</picture>
 
 <br/>
 
-<img src="https://img.shields.io/badge/📍_Pune,_India-0f172a?style=for-the-badge" alt="Location"/>
-<img src="https://img.shields.io/badge/💼_AI_Implementation_@_SDLC_Corp-1e3a8a?style=for-the-badge" alt="Current role"/>
-<img src="https://img.shields.io/badge/☁️_OCI_GenAI_Professional-7c3aed?style=for-the-badge" alt="OCI certified"/>
+<a href="#01--whoami"><kbd> whoami </kbd></a>&nbsp;
+<a href="#02--experience"><kbd> experience </kbd></a>&nbsp;
+<a href="#03--projects"><kbd> projects </kbd></a>&nbsp;
+<a href="#04--toolbox"><kbd> toolbox </kbd></a>&nbsp;
+<a href="#05--credentials"><kbd> credentials </kbd></a>&nbsp;
+<a href="#06--activity"><kbd> activity </kbd></a>&nbsp;
+<a href="#07--connect"><kbd> connect </kbd></a>
+
 <br/>
-<img src="https://komarev.com/ghpvc/?username=Sudhanshu591&label=Profile%20Views&style=flat-square&color=7c3aed&labelColor=0f172a" alt="Profile views"/>
-<a href="https://github.com/Sudhanshu591"><img src="https://img.shields.io/github/followers/Sudhanshu591?label=Followers&style=flat-square&logo=github&color=1e3a8a&labelColor=0f172a" alt="Followers"/></a>
+
+<a href="https://www.linkedin.com/in/sudhanshu-tamboli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<img src="https://img.shields.io/badge/OCI-GenAI%20Professional-F80000?style=flat-square&logo=oracle&logoColor=white" alt="OCI Generative AI Professional"/>
+<img src="https://img.shields.io/badge/based%20in-Pune%2C%20India-6d28d9?style=flat-square" alt="Based in Pune, India"/>
+<img src="https://komarev.com/ghpvc/?username=Sudhanshu591&label=visitors&style=flat-square&color=0e7490" alt="Profile visitors"/>
 
 </div>
 
 <br/>
 
-<!-- ═══════════════════════════════  ABOUT  ═══════════════════════════════ -->
-## 👋 About Me
+## 01 · whoami
 
-I'm an **AI/ML developer** and a **B.Tech graduate in Artificial Intelligence & Data Science**. I have **10+ months of industry experience** building Python-backed AI features and software products.
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/voice-dark.svg"/>
+    <img src="assets/voice-light.svg" width="330" alt="Animated voice agent: speech to text, RAG, LLM, text to speech. Response latency down 30 percent."/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/whoami-dark.svg"/>
+    <img src="assets/whoami-light.svg" width="470" alt="whoami. Role: AI/ML Developer. Work: SDLC Corp, AI Implementation. Focus: GenAI, RAG, agents, voice AI."/>
+  </picture>
+</p>
 
-I work on **end-to-end GenAI workflows**: data preparation, document ingestion, embeddings, retrieval, LLM inference, multimodal processing, APIs, validation and monitoring. My foundation is in ML/DL, statistical modelling, SQL and cloud deployment.
+I build **AI products that leave the notebook**. Day to day that means voice agents, retrieval pipelines and multimodal systems, all on a Python and FastAPI backbone. I care about the unglamorous parts too: ingestion, validation, fallbacks, latency and monitoring.
 
-- 🔭 **Currently:** building real-time **AI voice agents** (speech-to-text → RAG → LLM → text-to-speech) at **SDLC Corp**
-- 🤖 **Focus areas:** RAG pipelines, AI agents (LangGraph, AG2), voice AI, computer vision, and LLMOps
-- ☁️ **Certified:** Oracle Cloud Infrastructure **Generative AI Professional** (2025)
-- 🏆 **Hackathons:** SIH 2023 and Innohack 2025 semifinalist; Gen AI Buildathon semifinalist
-- 📝 **Research:** papers presented at **NCISET 2025**
-- 🤝 **Open to:** AI/ML roles, GenAI collaborations and interesting problems
-
-```python
-class SudhanshuTamboli:
-    role       = "AI/ML Developer"
-    location   = "Pune, Maharashtra, India 🇮🇳"
-    education  = "B.Tech, Artificial Intelligence & Data Science (2026)"
-    experience = "10+ months building production AI at SDLC Corp"
-
-    expertise  = ["Generative AI", "RAG", "AI Agents", "Voice AI",
-                  "Computer Vision", "NLP", "MLOps / LLMOps"]
-    stack      = ["Python", "FastAPI", "LangChain", "LangGraph", "LlamaIndex",
-                  "PyTorch", "TensorFlow", "OpenAI", "Gemini", "pgvector"]
-
-    def mission(self):
-        return "Turning AI research into reliable products people actually use."
-```
+> [!TIP]
+> **Right now:** building a production voice agent (speech to text, RAG, LLM, text to speech) and squeezing its response time. The latest round cut latency by **30%**.
 
 <br/>
 
-<!-- ═══════════════════════════════  EXPERIENCE  ═══════════════════════════════ -->
-## 💼 Professional Experience
-
-### 🎙️ Web Developer | AI Implementation — **SDLC Corp**
-<sub>📅 May 2026 – Present</sub>
-
-- Developing a production **Python/FastAPI AI voice agent** for automated call handling, using speech-to-text, **RAG**, LLM inference and text-to-speech.
-- Optimised the speech-to-text and LLM workflows, **cutting average response latency by 30%**.
-
-### 🧩 Web Development Intern — **SDLC Corp**
-<sub>📅 Nov 2025 – May 2026</sub>
-
-- Contributed to Python-based **Odoo ERP modules** through debugging, code fixes and product implementation.
-- Developed responsive landing pages and case-study pages.
-
-### 🌐 Google Student Ambassador — **Google**
-<sub>📅 Aug 2025 – Oct 2025</sub>
-
-- Selected and onboarded for a developer-focused student engagement initiative supporting technology learning and awareness.
-
-<br/>
-
-<!-- ═══════════════════════════════  TECH STACK  ═══════════════════════════════ -->
-## 🛠️ Technical Skills
+## 02 · experience
 
 <table>
-  <tr>
-    <td align="center" width="150"><b>💻 Programming</b></td>
-    <td><img src="https://skillicons.dev/icons?i=python,mysql,postgres,ts,js&theme=dark" alt="Languages"/>
-      <br/>
-      <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
-      <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
-      <img src="https://img.shields.io/badge/Numba-00A3E0?style=flat-square&logo=numba&logoColor=white" alt="Numba"/>
-      <img src="https://img.shields.io/badge/DSA_%7C_OOP_%7C_DBMS_%7C_OS-334155?style=flat-square" alt="CS fundamentals"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🧠 ML & Deep Learning</b></td>
-    <td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn&theme=dark" alt="ML"/>
-      <br/>
-      <img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/>
-      <img src="https://img.shields.io/badge/Classification_%7C_Regression-334155?style=flat-square" alt="Modelling"/>
-      <img src="https://img.shields.io/badge/Feature_Engineering-334155?style=flat-square" alt="Feature engineering"/>
-      <img src="https://img.shields.io/badge/Statistical_Modelling-334155?style=flat-square" alt="Statistics"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🤖 GenAI & Agents</b></td>
-    <td>
-      <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
-      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
-      <img src="https://img.shields.io/badge/LlamaIndex-6E3FF3?style=flat-square&logo=llamaindex&logoColor=white" alt="LlamaIndex"/>
-      <img src="https://img.shields.io/badge/LangServe-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangServe"/>
-      <img src="https://img.shields.io/badge/OpenAI_Assistants_%26_Agent_SDK-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI"/>
-      <img src="https://img.shields.io/badge/Google_ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
-      <img src="https://img.shields.io/badge/NVIDIA_NeMo-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA NeMo"/>
-      <img src="https://img.shields.io/badge/AG2_%2F_AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="AutoGen"/>
-      <img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
-      <br/>
-      <img src="https://img.shields.io/badge/LLMs_%7C_VLMs-334155?style=flat-square" alt="LLMs"/>
-      <img src="https://img.shields.io/badge/RAG_%7C_Embeddings-334155?style=flat-square" alt="RAG"/>
-      <img src="https://img.shields.io/badge/Prompt_Engineering-334155?style=flat-square" alt="Prompt engineering"/>
-      <img src="https://img.shields.io/badge/Fine--tuning-334155?style=flat-square" alt="Fine-tuning"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>👁️ Multimodal & Data</b></td>
-    <td><img src="https://skillicons.dev/icons?i=opencv&theme=dark" alt="OpenCV"/>
-      <br/>
-      <img src="https://img.shields.io/badge/YOLO-00FFFF?style=flat-square&logo=yolo&logoColor=black" alt="YOLO"/>
-      <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
-      <img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" alt="Whisper"/>
-      <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
-      <img src="https://img.shields.io/badge/NLP-334155?style=flat-square" alt="NLP"/>
-      <img src="https://img.shields.io/badge/Text_%7C_Image_%7C_Audio_Pipelines-334155?style=flat-square" alt="Pipelines"/>
-      <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
-      <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white" alt="Matplotlib"/>
-      <img src="https://img.shields.io/badge/ETL_%26_Data_Cleaning-334155?style=flat-square" alt="ETL"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>⚙️ Backend & APIs</b></td>
-    <td><img src="https://skillicons.dev/icons?i=fastapi,flask,django,mongodb,postgres&theme=dark" alt="Backend"/>
-      <br/>
-      <img src="https://img.shields.io/badge/REST_APIs-334155?style=flat-square" alt="REST"/>
-      <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets"/>
-      <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
-      <img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>☁️ Cloud & MLOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,azure,gcp,docker,git,github&theme=dark" alt="Cloud"/>
-      <br/>
-      <img src="https://img.shields.io/badge/Oracle_Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud"/>
-      <img src="https://img.shields.io/badge/MLOps_%2F_LLMOps-334155?style=flat-square" alt="MLOps"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="center"><b>🎨 Web (bonus)</b></td>
-    <td><img src="https://skillicons.dev/icons?i=nextjs,react,tailwind,nodejs,html,css&theme=dark" alt="Web"/></td>
-  </tr>
+<tr>
+<td width="110" valign="top"><code>May 2026</code><br/><sub>to present</sub></td>
+<td valign="top">
+
+**AI Implementation, Web Developer** · SDLC Corp
+
+- Building a production **Python/FastAPI voice agent** for automated call handling: speech to text, **RAG**, LLM inference and text to speech.
+- Tuned the STT and LLM stages to cut **average response latency by 30%**.
+
+</td>
+</tr>
+<tr>
+<td valign="top"><code>Nov 2025</code><br/><sub>to May 2026</sub></td>
+<td valign="top">
+
+**Web Development Intern** · SDLC Corp
+
+- Shipped fixes and features in Python-based **Odoo ERP** modules.
+- Built responsive landing pages and case-study pages.
+
+</td>
+</tr>
+<tr>
+<td valign="top"><code>Aug 2025</code><br/><sub>to Oct 2025</sub></td>
+<td valign="top">
+
+**Google Student Ambassador** · Google
+
+- Selected for a developer-focused student programme supporting tech learning and awareness on campus.
+
+</td>
+</tr>
 </table>
 
 <br/>
 
-<!-- ═══════════════════════════════  FEATURED PROJECTS  ═══════════════════════════════ -->
-## 🚀 Featured Projects
+## 03 · projects
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-pharmaask-dark.svg"/>
+    <img src="assets/card-pharmaask-light.svg" width="400" alt="PharmaASK: document-grounded RAG research assistant for pharma. 25 percent better retrieval accuracy."/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/card-medica-dark.svg"/>
+    <img src="assets/card-medica-light.svg" width="400" alt="Medica: multimodal medical imaging prototype for X-ray, MRI, CT and ultrasound."/>
+  </picture>
+  <a href="https://github.com/Sudhanshu591/Maitri">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-maitri-dark.svg"/>
+      <img src="assets/card-maitri-light.svg" width="400" alt="MAITRI: AI companion for astronauts with real-time video and audio emotion fusion."/>
+    </picture>
+  </a>
+  <a href="https://github.com/Sudhanshu591/Open-AI-Academy-Project-Mental-Heath-Well-Being-">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-wellbeing-dark.svg"/>
+      <img src="assets/card-wellbeing-light.svg" width="400" alt="Well-being Agents: AG2 swarm of assessment, action and follow-up agents."/>
+    </picture>
+  </a>
+  <a href="https://github.com/Sudhanshu591/ConstructionMgmt">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-buildflow-dark.svg"/>
+      <img src="assets/card-buildflow-light.svg" width="400" alt="BuildFlow: multi-tenant construction management SaaS from BOQ to billing."/>
+    </picture>
+  </a>
+  <a href="https://ephemeral-scone-c3baf6.netlify.app">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-ledger-dark.svg"/>
+      <img src="assets/card-ledger-light.svg" width="400" alt="Transaction Ledger: REST API with atomic money transfers and a React dashboard. Opens the live demo."/>
+    </picture>
+  </a>
+  <a href="https://github.com/Sudhanshu591/meetai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-meetai-dark.svg"/>
+      <img src="assets/card-meetai-light.svg" width="400" alt="MeetAI: meetings platform with AI agents and end-to-end type safety."/>
+    </picture>
+  </a>
+  <a href="https://github.com/Sudhanshu591?tab=repositories">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/card-more-dark.svg"/>
+      <img src="assets/card-more-light.svg" width="400" alt="More on GitHub: landing pages, client sites and experiments."/>
+    </picture>
+  </a>
+</p>
 
-### 💊 PharmaASK
-**AI pharmaceutical research assistant**
+<p align="center"><i>Cards marked ↗ open the repo or live demo. PharmaASK and Medica are case studies without public code.</i></p>
 
-- Built a **document-grounded RAG pipeline** covering uploads, text cleaning, chunking, embeddings, semantic retrieval and context-aware question answering, with an interactive Streamlit UI.
-- Optimised chunking and semantic search, **improving document retrieval accuracy by 25%**.
+<br/>
 
-`Python` `RAG` `LLMs` `Embeddings` `Streamlit`
+## 04 · toolbox
 
-</td>
-<td width="50%" valign="top">
-
-### 🩻 Medica
-**Multimodal medical imaging prototype**
-
-- An image-analysis prototype for **X-ray, MRI, CT and ultrasound** inputs that identifies the modality, detects regions, extracts structured findings and checks image quality.
-- Targets **90%+ classification accuracy** at **under 5 seconds per image**.
-
-`Python` `Gemini 2.0 Flash` `Computer Vision`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🛰️ [MAITRI: AI Assistant for Astronauts](https://github.com/Sudhanshu591/Maitri)
-**Multimodal emotional well-being monitoring**
-
-- Analyses **webcam video and microphone audio** in real time to detect emotions, fuses both signals, and raises alerts on high stress.
-- Includes an empathetic **DialoGPT chatbot** and emotion-trend charts.
-
-`Python` `FastAPI` `FER` `DialoGPT` `Chart.js`
-
-</td>
-<td width="50%" valign="top">
-
-### 🧠 [AI Mental Well-being Agent Team](https://github.com/Sudhanshu591/Open-AI-Academy-Project-Mental-Heath-Well-Being-)
-**Multi-agent system · OpenAI Academy project**
-
-- Uses **AG2's swarm orchestration** to coordinate **Assessment**, **Action** and **Follow-up** agents.
-- Produces personalised coping plans, resource recommendations and long-term support strategies.
-
-`Python` `AG2 / AutoGen` `Swarm Agents` `Streamlit`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🏗️ [BuildFlow Enterprise](https://github.com/Sudhanshu591/ConstructionMgmt)
-**Construction-management SaaS**
-
-- A multi-tenant, API-first platform that connects estimating, procurement, field operations and commercial billing in one permission-aware workflow.
-
-`Next.js 15` `NestJS` `Prisma` `PostgreSQL` `Turborepo` `Docker`
-
-</td>
-<td width="50%" valign="top">
-
-### 💳 [Transaction Ledger](https://github.com/Sudhanshu591/Ledger-Transaction-App-Confluencr-)
-**Full-stack money ledger**
-
-- A REST API for accounts, credits and debits, balances, paginated history and **atomic transfers**, with a React dashboard and tests that run against a real Postgres engine.
-
-`Express 5` `Zod` `PostgreSQL` `Supabase` `React`
-<br/>🔗 [**Live Demo**](https://ephemeral-scone-c3baf6.netlify.app)
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### 🎥 [MeetAI](https://github.com/Sudhanshu591/meetai)
-**AI-powered meetings platform**
-
-- A full-stack SaaS app with type-safe end-to-end APIs, modern authentication and a serverless Postgres backend.
-
-`Next.js` `tRPC` `Drizzle ORM` `Neon` `Better Auth`
-
-</td>
-<td width="50%" valign="top"></td>
-</tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,flask,django&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn,opencv,fastapi,flask,django&theme=light" alt="Python, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, Flask, Django"/>
+  </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mongodb,docker,aws,azure,gcp,git,nextjs&theme=dark"/>
+    <img src="https://skillicons.dev/icons?i=postgres,mongodb,docker,aws,azure,gcp,git,nextjs&theme=light" alt="PostgreSQL, MongoDB, Docker, AWS, Azure, GCP, Git, Next.js"/>
+  </picture>
+</p>
 
 <details>
-<summary><b>🎨 More work: landing pages & web projects (click to expand)</b></summary>
+<summary><b>🤖 GenAI & agents</b>&nbsp; <sub>LLMs, RAG, orchestration</sub></summary>
 <br/>
 
-| Project | Description | Stack |
-| :-- | :-- | :-- |
-| 🛡️ [**Assurio**](https://github.com/Sudhanshu591/Assurio-Landing-Page) | Marketing landing page | HTML · CSS |
-| 🏨 [**InnCentral**](https://github.com/Sudhanshu591/InnCentral-Landing-Page) | Hospitality landing page | HTML · CSS |
-| ✨ [**Dan**](https://github.com/Sudhanshu591/Dan-Landing-Page) | Landing page | HTML · CSS |
-| 📊 [**AMS**](https://github.com/Sudhanshu591/AMS-Landing-Page) | Animated product landing page | React · Vite · Framer Motion |
-| 🍽️ [**Murar's Foods**](https://github.com/Sudhanshu591/Murar-s-Foods) | Food brand website | Next.js · Firebase |
-| 🌦️ [**Weather Now**](https://github.com/Sudhanshu591/Weather-Now-For-Aganitha-Cognitive-Solutions-) | Weather app | Next.js · TypeScript |
-| 🔐 [**AI & Security Day**](https://github.com/Sudhanshu591/Ai-and-Security-day-SUDHANSHU-) | Event website | Next.js · Framer Motion |
-| 🎓 [**Student Management**](https://github.com/Sudhanshu591/studentmanagement) | CRUD system for student records | PHP |
+<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langgraph&logoColor=white" alt="LangGraph"/>
+<img src="https://img.shields.io/badge/LlamaIndex-6E3FF3?style=flat-square&logo=llamaindex&logoColor=white" alt="LlamaIndex"/>
+<img src="https://img.shields.io/badge/LangServe-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangServe"/>
+<img src="https://img.shields.io/badge/OpenAI%20Agent%20SDK-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI Agent SDK"/>
+<img src="https://img.shields.io/badge/Google%20ADK-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google ADK"/>
+<img src="https://img.shields.io/badge/NVIDIA%20NeMo-76B900?style=flat-square&logo=nvidia&logoColor=white" alt="NVIDIA NeMo"/>
+<img src="https://img.shields.io/badge/AG2%20%2F%20AutoGen-0078D4?style=flat-square&logo=microsoft&logoColor=white" alt="AG2"/>
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" alt="n8n"/>
+<img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="pgvector"/>
+
+RAG · embeddings · prompt engineering · fine-tuning · LLMs and VLMs · MLOps and LLMOps
+
+</details>
+
+<details>
+<summary><b>👁️ Multimodal & data</b>&nbsp; <sub>vision, speech, analytics</sub></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Gemini"/>
+<img src="https://img.shields.io/badge/Whisper-412991?style=flat-square&logo=openai&logoColor=white" alt="Whisper"/>
+<img src="https://img.shields.io/badge/YOLO-111F68?style=flat-square&logo=yolo&logoColor=white" alt="YOLO"/>
+<img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/>
+<img src="https://img.shields.io/badge/Numba-00A3E0?style=flat-square&logo=numba&logoColor=white" alt="Numba"/>
+<img src="https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white" alt="Keras"/>
+<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square" alt="Matplotlib"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
+
+NLP · text, image and audio pipelines · ETL and data cleaning · classification, regression, feature engineering
+
+</details>
+
+<details>
+<summary><b>⚙️ Backend, cloud & web</b>&nbsp; <sub>APIs, infra, frontends</sub></summary>
+<br/>
+
+<img src="https://img.shields.io/badge/REST%20APIs-334155?style=flat-square" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets"/>
+<img src="https://img.shields.io/badge/Oracle%20Cloud-F80000?style=flat-square&logo=oracle&logoColor=white" alt="Oracle Cloud"/>
+<img src="https://img.shields.io/badge/Odoo-714B67?style=flat-square&logo=odoo&logoColor=white" alt="Odoo"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/Tailwind-0F172A?style=flat-square&logo=tailwindcss&logoColor=38BDF8" alt="Tailwind CSS"/>
+<img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/>
+
+DSA · OOP · DBMS · operating systems
 
 </details>
 
 <br/>
 
-<!-- ═══════════════════════════════  EDUCATION  ═══════════════════════════════ -->
-## 🎓 Education
+## 05 · credentials
 
-| Degree | Institution | Years |
-| :-- | :-- | :-: |
-| 🎓 **B.Tech, Artificial Intelligence & Data Science** | CSMSS Chh. Shahu College of Engineering | 2023 – 2026 |
-| 📘 **Diploma, Computer Science & Engineering** | Maharashtra Institute of Technology | 2020 – 2023 |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+**🎓 Education**
+
+**B.Tech, AI & Data Science**<br/>
+<i>CSMSS Chh. Shahu College of Engineering · 2023 to 2026</i>
+
+**Diploma, Computer Science**<br/>
+<i>Maharashtra Institute of Technology · 2020 to 2023</i>
+
+</td>
+<td width="50%" valign="top">
+
+**🏆 Recognition**
+
+- 📝 2 papers at **NCISET 2025**: *Stock Market Trend Prediction* and *LEO Desktop Voice Assistant*
+- 🥇 Semifinalist: **SIH 2023**, **Innohack 2025**, **Gen AI Buildathon**
+- 🚀 Participant: **SIH 2025**
+
+</td>
+</tr>
+</table>
+
+<details>
+<summary><b>📜 Certifications</b>&nbsp; <sub>7 certificates, click to expand</sub></summary>
+<br/>
+
+- ☁️ **Oracle Cloud Infrastructure:** Generative AI Professional (2025) · AI Foundations Associate · OCI Associate (2025)
+- 🧠 **NPTEL, IIT Ropar:** Deep Learning
+- 🤖 **OpenAI Academy:** Generative AI Mastery
+- 🔤 Transformer Models and BERT Model
+- ⚡ AI Agents using n8n
+
+</details>
 
 <br/>
 
-<!-- ═══════════════════════════════  CERTIFICATIONS & ACHIEVEMENTS  ═══════════════════════════════ -->
-## 📜 Certifications
+## 06 · activity
 
-<div align="center">
-
-<img src="https://img.shields.io/badge/OCI_Generative_AI_Professional_(2025)-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI GenAI Professional"/>
-<img src="https://img.shields.io/badge/OCI_AI_Foundations_Associate-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI AI Foundations"/>
-<img src="https://img.shields.io/badge/OCI_Associate_2025-F80000?style=for-the-badge&logo=oracle&logoColor=white" alt="OCI Associate"/>
-<br/>
-<img src="https://img.shields.io/badge/NPTEL_Deep_Learning_(IIT_Ropar)-1e3a8a?style=for-the-badge" alt="NPTEL Deep Learning"/>
-<img src="https://img.shields.io/badge/Transformer_Models_%26_BERT-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Transformers & BERT"/>
-<br/>
-<img src="https://img.shields.io/badge/Generative_AI_Mastery_(OpenAI_Academy)-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Academy"/>
-<img src="https://img.shields.io/badge/AI_Agents_using_n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n Agents"/>
-
-</div>
-
-## 🏆 Research & Recognition
-
-- 📝 **Research (NCISET 2025):** *Stock Market Trend Prediction* and *LEO: Desktop Voice Assistant*
-- 🥇 **Smart India Hackathon 2023:** Semifinalist
-- 🥇 **Innohack 2025:** Semifinalist
-- 🤖 **Gen AI Buildathon:** Semifinalist
-- 🚀 **Smart India Hackathon 2025:** Participant
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Sudhanshu591&show_icons=true&hide_border=true&bg_color=10172e&title_color=a78bfa&icon_color=22d3ee&text_color=c7cce0&ring_color=8b5cf6"/>
+    <img src="https://github-readme-stats.vercel.app/api?username=Sudhanshu591&show_icons=true&hide_border=true&bg_color=fbfcff&title_color=6d28d9&icon_color=0e7490&text_color=334155&ring_color=6d28d9" width="460" alt="GitHub stats"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu591&layout=compact&hide_border=true&bg_color=10172e&title_color=a78bfa&text_color=c7cce0&langs_count=6"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu591&layout=compact&hide_border=true&bg_color=fbfcff&title_color=6d28d9&text_color=334155&langs_count=6" width="330" alt="Top languages"/>
+  </picture>
+  <br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Sudhanshu591&hide_border=true&background=10172E&ring=8B5CF6&fire=22D3EE&currStreakLabel=A78BFA&sideLabels=C7CCE0&currStreakNum=E6E9F5&sideNums=E6E9F5&dates=8A93B5&stroke=232D52"/>
+    <img src="https://streak-stats.demolab.com?user=Sudhanshu591&hide_border=true&background=FBFCFF&ring=6D28D9&fire=0E7490&currStreakLabel=6D28D9&sideLabels=334155&currStreakNum=0F172A&sideNums=0F172A&dates=5B6478&stroke=DDE3F0" width="800" alt="Contribution streak"/>
+  </picture>
+  <br/><br/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sudhanshu591/Sudhanshu591/output/github-contribution-grid-snake-dark.svg"/>
+    <img src="https://raw.githubusercontent.com/Sudhanshu591/Sudhanshu591/output/github-contribution-grid-snake.svg" width="100%" alt="Contribution snake eating the contribution graph"/>
+  </picture>
+</p>
 
 <br/>
 
-<!-- ═══════════════════════════════  STATS  ═══════════════════════════════ -->
-## 📊 GitHub Analytics
+## 07 · connect
 
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Sudhanshu591&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=7c3aed&icon_color=38bdf8&text_color=e2e8f0&count_private=true&include_all_commits=true" alt="GitHub Stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sudhanshu591&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=7c3aed&text_color=e2e8f0&langs_count=8" alt="Top Languages"/>
-
-<img src="https://streak-stats.demolab.com?user=Sudhanshu591&theme=tokyonight&hide_border=true&background=0f172a&ring=7c3aed&fire=38bdf8&currStreakLabel=7c3aed" alt="GitHub Streak"/>
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Sudhanshu591&theme=tokyo-night&hide_border=true&bg_color=0f172a&color=7c3aed&line=38bdf8&point=e2e8f0&area=true" alt="Contribution Graph"/>
+<p align="center">
+  Open to <b>AI/ML roles</b>, <b>GenAI collaborations</b> and hard problems worth solving.
+  <br/><br/>
+  <a href="https://www.linkedin.com/in/sudhanshu-tamboli/"><img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/></a>
+  <a href="https://github.com/Sudhanshu591?tab=repositories"><img src="https://img.shields.io/badge/Browse%20repos-181717?style=for-the-badge&logo=github&logoColor=white" alt="Browse repositories"/></a>
+</p>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sudhanshu591/Sudhanshu591/output/github-contribution-grid-snake-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sudhanshu591/Sudhanshu591/output/github-contribution-grid-snake.svg"/>
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/Sudhanshu591/Sudhanshu591/output/github-contribution-grid-snake.svg"/>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"/>
+  <img src="assets/footer-light.svg" width="100%" alt="Thanks for stopping by. Let's build something."/>
 </picture>
-
-</div>
-
-<br/>
-
-<!-- ═══════════════════════════════  CONNECT  ═══════════════════════════════ -->
-## 🤝 Let's Connect
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/sudhanshu-tamboli/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-<a href="https://github.com/Sudhanshu591"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-
-<br/><br/>
-
-> 💬 *"The best way to predict the future is to build it."*
-
-⭐ **If you find my work interesting, drop a star on a repo. It keeps me building!** ⭐
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=120&section=footer" width="100%" alt="footer"/>
-
-</div>
